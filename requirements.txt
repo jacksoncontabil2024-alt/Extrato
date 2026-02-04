@@ -1,0 +1,7 @@
+
+pandas
+openpyxl
+pdfplumber
+pillow
+pytesseract
+streamlit
